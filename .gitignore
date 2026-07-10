@@ -13,8 +13,6 @@ node_modules
 /prisma/dev.sqlite-journal
 database.sqlite
 
-.env
-.env.*
 !.env.example
 
 # Firebase service account keys
@@ -38,3 +36,7 @@ shopify-webpush-app/cloudflare-cron/.wrangler/
 .react-router/
 .vercel
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
